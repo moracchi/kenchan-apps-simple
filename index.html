@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>けんちゃんアプリ一覧</title>
+  <meta name="description" content="けんちゃんのゲーム・でんたく・ツールをすぐに開けるシンプルなアプリ一覧ページです。" />
+  <meta name="theme-color" content="#F5F6F8" />
+  <!-- iPad Safari ホーム画面追加（Webクリップ）対応 -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="けんちゃんアプリ" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body ontouchstart="">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="brand-icon" src="favicon.svg" alt="" width="28" height="28" aria-hidden="true" />
+        <h1 id="site-title" class="site-title">けんちゃんアプリ一覧</h1>
+        <span id="app-count" class="app-count" aria-live="polite"></span>
+      </div>
+      <nav id="category-nav" class="category-nav" aria-label="カテゴリ絞り込み" role="tablist"></nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <ul id="app-grid" class="app-grid" aria-label="アプリ一覧"></ul>
+    <noscript>
+      <p class="noscript-msg">アプリ一覧を表示するには、Safariの設定でJavaScriptを有効にしてください。</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">タップするとあたらしいタブでひらきます</p>
+      <a
+        id="original-link"
+        class="footer-link"
+        href="https://moracchi.github.io/kenchan-apps/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        ゲーム版をひらく ↗
+      </a>
+    </div>
+  </footer>
+
+  <script src="apps.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

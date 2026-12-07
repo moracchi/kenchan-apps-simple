@@ -1,0 +1,176 @@
+/**
+ * けんちゃんアプリ一覧（シンプル版）— アプリデータ
+ *
+ * 【新しいアプリを追加する方法】
+ * 1. スクリーンショット画像（16:10 推奨）を images/ フォルダに入れる
+ * 2. 下の KENCHAN_APPS 配列に 1 ブロック追加して保存・push する
+ *
+ * {
+ *   title: "アプリ名",
+ *   subtitle: "バージョンや補足（不要なら ""）",
+ *   url: "https://moracchi.github.io/your-app/",
+ *   image: "images/your-app.webp",
+ *   category: "school", // "school" | "math" | "calc" | "tool"
+ *   description: "簡単な説明（1〜2行）",
+ *   hidden: false
+ * },
+ */
+
+window.SITE_CONFIG = {
+  title: "けんちゃんアプリ一覧",
+  // true: 新しいタブで開く（iPad Safari で一覧に戻りやすいため推奨）
+  openInNewTab: true,
+  // 元のゲーム版ページへのリンク（不要なら空文字 ""）
+  originalUrl: "https://moracchi.github.io/kenchan-apps/"
+};
+
+window.APP_CATEGORIES = [
+  { id: "all", label: "ぜんぶ" },
+  { id: "school", label: "がっこう" },
+  { id: "math", label: "そすう・かず" },
+  { id: "calc", label: "でんたく" },
+  { id: "tool", label: "ツール" }
+];
+
+window.KENCHAN_APPS = [
+  {
+    id: "prime-catcher",
+    title: "素数をつかまえろ！Another",
+    subtitle: "3D ナンバーロード版",
+    url: "https://moracchi.github.io/prime-catcher/",
+    image: "images/prime-catcher.webp",
+    category: "math",
+    description: "手前からおくへ流れる3Dロードで、そすうだけをキャッチするゲーム。ランキングつき。",
+    hidden: false
+  },
+  {
+    id: "sosu",
+    title: "けんちゃんの そすうを つかまえろ！",
+    subtitle: "オリジナル版",
+    url: "https://moracchi.github.io/ken-calculator/sosu/",
+    image: "images/sosu.webp",
+    category: "math",
+    description: "そすうをタッチ、ごうせいすうはみおくるゲーム。そすうずかん（全46こ）つき。",
+    hidden: false
+  },
+  {
+    id: "8kumi-another",
+    title: "8組出口 Another",
+    subtitle: "もうひとつの 学校のろうか",
+    url: "https://moracchi.github.io/ken-calculator/8kumi-another/",
+    image: "images/8kumi-another.webp",
+    category: "school",
+    description: "全34しゅるいの「いへん」をさがす3Dろうか。すいそうのさかなを8ぴきあつめよう。",
+    hidden: false
+  },
+  {
+    id: "8kumi",
+    title: "8くみ でぐち",
+    subtitle: "ほんけ 3D版",
+    url: "https://moracchi.github.io/ken-calculator/8kumi/",
+    image: "images/8kumi.webp",
+    category: "school",
+    description: "いへんがあればひきかえし、なければすすむ。夕やけの3Dろうかで出口をめざすゲーム。",
+    hidden: false
+  },
+  {
+    id: "tegami3d",
+    title: "てがみがかり 3D",
+    subtitle: "3D ろうか大ぼうけん",
+    url: "https://moracchi.github.io/ken-calculator/tegami3d/",
+    image: "images/tegami3d.webp",
+    category: "school",
+    description: "3Dのろうかを歩いてしょくいんしつのポストへ。スタンプカード・シールちょうつき。",
+    hidden: false
+  },
+  {
+    id: "tegami",
+    title: "てがみがかり けんちゃん",
+    subtitle: "2D イラスト版",
+    url: "https://moracchi.github.io/ken-calculator/tegami/",
+    image: "images/tegami.webp",
+    category: "school",
+    description: "2Dイラストのろうかを歩いてポストをみにいくゲーム。きせかえもたのしめるよ。",
+    hidden: false
+  },
+  {
+    id: "ken-calculator",
+    title: "けんちゃん専用計算機",
+    subtitle: "45桁・多機能ポップ版",
+    url: "https://moracchi.github.io/ken-calculator/",
+    image: "images/ken-calculator.webp",
+    category: "calc",
+    description: "45けたまで計算できる多機能でんたく。そすう判定・そいんすう・よみあげ対応。",
+    hidden: false
+  },
+  {
+    id: "kenchan-calculator",
+    title: "けんちゃん専用計算機",
+    subtitle: "けんちゃんの数ラボ版",
+    url: "https://moracchi.github.io/kenchan-calculator/",
+    image: "images/kenchan-calculator.webp",
+    category: "calc",
+    description: "きいろいデザインの別バージョンでんたく。発展キー・計算ツール・メモリーつき。",
+    hidden: false
+  },
+  {
+    id: "battery",
+    title: "かぞくのバッテリー",
+    subtitle: "げんき度チェック",
+    url: "https://moracchi.github.io/ken-calculator/battery/",
+    image: "images/battery.webp",
+    category: "tool",
+    description: "パパ・ママ・けんちゃんのげんき度をでんちの％とグラフでみえる化するツール。",
+    hidden: false
+  },
+  {
+    id: "dice",
+    title: "すごろく サイコロ",
+    subtitle: "タップ＆ふってころがす",
+    url: "https://moracchi.github.io/dice/",
+    image: "images/dice.webp",
+    category: "tool",
+    description: "タップやふってころがす3D風サイコロ。長おしチャージでにじいろサイコロも出るよ。",
+    hidden: false
+  },
+  {
+    id: "nunberblocks_calc_m",
+    title: "ナンバーブロックス計算機",
+    subtitle: "√（ルート）・±つき拡張版",
+    url: "https://moracchi.github.io/nunberblocks_calc_m/",
+    image: "images/nunberblocks_calc_m.webp",
+    category: "calc",
+    description: "キャラの数字キーでんたく。四則計算にくわえて「±」と「√（ルート）」も使えるよ。",
+    hidden: false
+  },
+  {
+    id: "nunberblocks_calc",
+    title: "ナンバーブロックス計算機",
+    subtitle: "四則演算シンプル版",
+    url: "https://moracchi.github.io/nunberblocks_calc/",
+    image: "images/nunberblocks_calc.webp",
+    category: "calc",
+    description: "大きな「＝」と「0」キーで押しやすい、＋・−・×・÷ のシンプルなキャラでんたく。",
+    hidden: false
+  },
+  {
+    id: "kakezan",
+    title: "究極掛け算BATTLE",
+    subtitle: "Super Multiplication Challenge",
+    url: "https://moracchi.github.io/kakezan/",
+    image: "images/kakezan.webp",
+    category: "math",
+    description: "答えが3けた・4けたのかけざんクイズ。れんぞくせいかいでハイスコアをめざそう。",
+    hidden: false
+  },
+  {
+    id: "Saikoro_Roulette_gemini",
+    title: "サイコロルーレット",
+    subtitle: "BGM・出た目ログつき",
+    url: "https://moracchi.github.io/Saikoro_Roulette_gemini/",
+    image: "images/Saikoro_Roulette_gemini.webp",
+    category: "tool",
+    description: "1〜6の目をルーレットのようにストップ。出た目のかい数とログをじどう記録。",
+    hidden: false
+  }
+];
