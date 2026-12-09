@@ -34,6 +34,16 @@ window.APP_CATEGORIES = [
 
 window.KENCHAN_APPS = [
   {
+    id: "sansu",
+    title: "けんちゃんのさんすう学校",
+    subtitle: "2ねん1くみから スタート！",
+    url: "https://moracchi.github.io/ken-calculator/sansu/",
+    image: "images/sansu.webp",
+    category: "school",
+    description: "ほうそうのもんだいに合わせ、学校のしかけからすうじを集めて答えるゲーム。全10もん。",
+    hidden: false
+  },
+  {
     id: "prime-catcher",
     title: "素数をつかまえろ！Another",
     subtitle: "3D ナンバーロード版",
