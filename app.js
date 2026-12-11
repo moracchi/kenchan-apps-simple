@@ -92,7 +92,8 @@
 
     if (app.image) {
       const img = document.createElement("img");
-      img.src = app.image;
+      const sep = app.image.indexOf("?") === -1 ? "?" : "&";
+      img.src = config.assetVersion ? app.image + sep + "v=" + encodeURIComponent(config.assetVersion) : app.image;
       img.alt = (app.title || "アプリ") + " の画面";
       img.width = 1024;
       img.height = 640;

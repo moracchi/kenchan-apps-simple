@@ -21,7 +21,9 @@ window.SITE_CONFIG = {
   // true: 新しいタブで開く（iPad Safari で一覧に戻りやすいため推奨）
   openInNewTab: true,
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
-  originalUrl: "https://moracchi.github.io/kenchan-apps/"
+  originalUrl: "https://moracchi.github.io/kenchan-apps/",
+  // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
+  assetVersion: "20261211"
 };
 
 window.APP_CATEGORIES = [
@@ -33,6 +35,26 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "tegami3d-sugoroku",
+    title: "てがみがかり 3D すごろく",
+    subtitle: "みんなで だいぼうけん版",
+    url: "https://moracchi.github.io/tegami3d-sugoroku/",
+    image: "images/tegami3d-sugoroku.webp",
+    category: "school",
+    description: "2ねん1くみからポストを往復する3Dすごろく。みんなでイベントやハイタッチで遊ぼう。",
+    hidden: false
+  },
+  {
+    id: "sugoroku",
+    title: "てがみがかり すごろく 3D",
+    subtitle: "見おろし校舎・15しゅるいのマス",
+    url: "https://moracchi.github.io/ken-calculator/sugoroku/",
+    image: "images/sugoroku.webp",
+    category: "school",
+    description: "校舎を見おろす3Dすごろく。15しゅるいのマスやほしでサイコロ2こ、ゾロめボーナスつき。",
+    hidden: false
+  },
   {
     id: "sansu",
     title: "けんちゃんのさんすう学校",
