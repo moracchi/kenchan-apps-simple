@@ -10,7 +10,7 @@
  *   subtitle: "バージョンや補足（不要なら ""）",
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
- *   category: "school", // "school" | "drive" | "math" | "calc" | "tool"
+ *   category: "school", // "school" | "action" | "drive" | "math" | "calc" | "tool"
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
  * },
@@ -23,12 +23,13 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261212"
+  assetVersion: "20261212-2"
 };
 
 window.APP_CATEGORIES = [
   { id: "all", label: "ぜんぶ" },
   { id: "school", label: "がっこう" },
+  { id: "action", label: "アクション" },
   { id: "drive", label: "ドライブ" },
   { id: "math", label: "そすう・かず" },
   { id: "calc", label: "でんたく" },
@@ -36,6 +37,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "cornsoup-runner",
+    title: "けんちゃんランナー",
+    subtitle: "〜コーンスープ大冒険〜 ドット絵ランゲーム",
+    url: "https://moracchi.github.io/cornsoup-runner/",
+    image: "images/cornsoup-runner.webp",
+    category: "action",
+    description: "2段ジャンプやしゃがみで障害物・おとしあなをかわし、コーンスープやアイテムを集めて走るランゲーム。",
+    hidden: false
+  },
   {
     id: "keiyo-road-drive",
     title: "E14 京葉道路 3D DRIVE",
