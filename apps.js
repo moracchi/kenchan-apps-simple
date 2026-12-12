@@ -10,7 +10,7 @@
  *   subtitle: "バージョンや補足（不要なら ""）",
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
- *   category: "school", // "school" | "math" | "calc" | "tool"
+ *   category: "school", // "school" | "drive" | "math" | "calc" | "tool"
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
  * },
@@ -23,18 +23,39 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261211"
+  assetVersion: "20261212"
 };
 
 window.APP_CATEGORIES = [
   { id: "all", label: "ぜんぶ" },
   { id: "school", label: "がっこう" },
+  { id: "drive", label: "ドライブ" },
   { id: "math", label: "そすう・かず" },
   { id: "calc", label: "でんたく" },
   { id: "tool", label: "ツール" }
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "keiyo-road-drive",
+    title: "E14 京葉道路 3D DRIVE",
+    subtitle: "篠崎IC → 蘇我IC 運転席3Dドライブ",
+    url: "https://moracchi.github.io/keiyo-road-drive/",
+    image: "images/keiyo-road-drive.webp",
+    category: "drive",
+    description: "右ハンドル運転席からE14京葉道路の下り14kmを走る3Dドライブゲーム。昼・夕方・夜に切替OK。",
+    hidden: false
+  },
+  {
+    id: "kenchan-school-survival",
+    title: "けんちゃんの学校サバイバル",
+    subtitle: "ボールとたてで戦う 3D学校FPS",
+    url: "https://moracchi.github.io/kenchan-school-survival/",
+    image: "images/kenchan-school-survival.webp",
+    category: "school",
+    description: "3Dの校舎でモンスターにけんちゃんボールを投げて戦うサバイバルゲーム。たてガードやスープつき。",
+    hidden: false
+  },
   {
     id: "tegami3d-sugoroku",
     title: "てがみがかり 3D すごろく",
@@ -63,6 +84,16 @@ window.KENCHAN_APPS = [
     image: "images/sansu.webp",
     category: "school",
     description: "ほうそうのもんだいに合わせ、学校のしかけからすうじを集めて答えるゲーム。全10もん。",
+    hidden: false
+  },
+  {
+    id: "kenchan-prime-game",
+    title: "けんちゃんの素数集めゲーム",
+    subtitle: "1〜1000 素数タッチ・FEVERつき",
+    url: "https://moracchi.github.io/kenchan-prime-game/",
+    image: "images/kenchan-prime-game.webp",
+    category: "math",
+    description: "ならんだ数字からそすうだけをタッチして集めるゲーム。10コンボのFEVERや素数ずかん（全168種）つき。",
     hidden: false
   },
   {
