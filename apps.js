@@ -10,7 +10,7 @@
  *   subtitle: "バージョンや補足（不要なら ""）",
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
- *   category: "school", // "birthday" | "school" | "action" | "drive" | "math" | "calc" | "tool"
+ *   category: "school", // "birthday" | "school" | "action" | "music" | "drive" | "math" | "calc" | "tool"
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
  * },
@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261213-2"
+  assetVersion: "20261213-3"
 };
 
 window.APP_CATEGORIES = [
@@ -31,6 +31,7 @@ window.APP_CATEGORIES = [
   { id: "birthday", label: "たんじょうび" },
   { id: "school", label: "がっこう" },
   { id: "action", label: "アクション" },
+  { id: "music", label: "おんがく" },
   { id: "drive", label: "ドライブ" },
   { id: "math", label: "そすう・かず" },
   { id: "calc", label: "でんたく" },
@@ -38,6 +39,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-music",
+    title: "けんちゃんミュージック",
+    subtitle: "4レーン ネオンリズムゲーム",
+    url: "https://moracchi.github.io/kenchan-music/",
+    image: "images/kenchan-music.webp",
+    category: "music",
+    description: "流れてくる光のノーツをリズムに合わせてタップする音ゲー。かんたん・ふつう・むずかしいの3難易度＆オートプレイつき。",
+    hidden: false
+  },
   {
     id: "ken-8th-birthday",
     title: "けんちゃん 8さい おめでとう！",
