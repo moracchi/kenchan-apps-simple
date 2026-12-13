@@ -10,7 +10,7 @@
  *   subtitle: "バージョンや補足（不要なら ""）",
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
- *   category: "school", // "school" | "action" | "drive" | "math" | "calc" | "tool"
+ *   category: "school", // "birthday" | "school" | "action" | "drive" | "math" | "calc" | "tool"
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
  * },
@@ -23,11 +23,12 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261213"
+  assetVersion: "20261213-2"
 };
 
 window.APP_CATEGORIES = [
   { id: "all", label: "ぜんぶ" },
+  { id: "birthday", label: "たんじょうび" },
   { id: "school", label: "がっこう" },
   { id: "action", label: "アクション" },
   { id: "drive", label: "ドライブ" },
@@ -37,6 +38,26 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "ken-8th-birthday",
+    title: "けんちゃん 8さい おめでとう！",
+    subtitle: "ワクワクメーター・ブロックつみあげ＆ピアノ",
+    url: "https://moracchi.github.io/ken-8th-birthday/",
+    image: "images/ken-8th-birthday.webp",
+    category: "birthday",
+    description: "あと何回ねたら8さいか分かるカウントダウン。クレーンで8をつくるブロックつみあげとハッピーバースデーのピアノつき。",
+    hidden: false
+  },
+  {
+    id: "kenchan-8th-birthday",
+    title: "けんちゃん 8さい おたんじょうび大作戦！",
+    subtitle: "カウントダウン・3つのミニゲーム＆バッジ",
+    url: "https://moracchi.github.io/kenchan-8th-birthday/",
+    image: "images/kenchan-8th-birthday.webp",
+    category: "birthday",
+    description: "8さいまでのカウントダウンと、8をつくるたし算・ふうせんタッチ・ひかるピアノの3つのミニゲームでバッジを集めよう。",
+    hidden: false
+  },
   {
     id: "suugaku-daibouken",
     title: "けんちゃんとうんち博士の すうがく大冒険",
