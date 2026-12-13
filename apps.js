@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261212-2"
+  assetVersion: "20261213"
 };
 
 window.APP_CATEGORIES = [
@@ -37,6 +37,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "suugaku-daibouken",
+    title: "けんちゃんとうんち博士の すうがく大冒険",
+    subtitle: "全7テーマ・おはなし＆ミニゲーム",
+    url: "https://moracchi.github.io/suugaku-daibouken/",
+    image: "images/suugaku-daibouken.webp",
+    category: "math",
+    description: "そすう・むげん・フィボナッチなど7つのふしぎを、おしゃべりとミニゲームで体験できるアドベンチャー。音声よみあげつき。",
+    hidden: false
+  },
   {
     id: "cornsoup-runner",
     title: "けんちゃんランナー",
