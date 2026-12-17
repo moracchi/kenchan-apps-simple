@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261218"
+  assetVersion: "20261218-2"
 };
 
 window.APP_CATEGORIES = [
@@ -39,6 +39,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-number-island",
+    title: "けんちゃんのナンバークラフト",
+    subtitle: "いきものブロック・3Dうきしま版",
+    url: "https://moracchi.github.io/kenchan-number-island/",
+    image: "images/kenchan-number-island.webp",
+    category: "math",
+    description: "イッカク・ウサギ・タコなど1〜9のいきものブロックを、3Dのしまに自由につんだりこわしたりして遊べるよ。",
+    hidden: false
+  },
   {
     id: "kenchan-number-craft",
     title: "けんちゃんのナンバークラフト",
