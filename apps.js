@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261214"
+  assetVersion: "20261218"
 };
 
 window.APP_CATEGORIES = [
@@ -39,6 +39,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-number-craft",
+    title: "けんちゃんのナンバークラフト",
+    subtitle: "マイクラ風 3Dブロックつみあげ",
+    url: "https://moracchi.github.io/kenchan-number-craft/",
+    image: "images/kenchan-number-craft.webp",
+    category: "math",
+    description: "ナンバーブロックス1〜9のブロックを30×30の3D世界で自由に積み上げよう。かお付き・すうじ入り切替や飛行モードつき。",
+    hidden: false
+  },
   {
     id: "kenchan-rhythm",
     title: "けんちゃんミュージック LUMINOUS",
