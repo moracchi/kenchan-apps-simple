@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261218-2"
+  assetVersion: "20261219"
 };
 
 window.APP_CATEGORIES = [
@@ -39,6 +39,26 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-pinball",
+    title: "けんちゃんピンボール",
+    subtitle: "あかるい2D見おろし・シンプル操作版",
+    url: "https://moracchi.github.io/kenchan-pinball/",
+    image: "images/kenchan-pinball.webp",
+    category: "action",
+    description: "青空＆イラストの2D見おろし版。自動発射と大きな左右ボタンで遊びやすく、1〜3バンパー・2倍FEVER・総武線ボーナスつき。",
+    hidden: false
+  },
+  {
+    id: "kenchan-pinball-gemini",
+    title: "けんちゃんピンボール Gemini 3D",
+    subtitle: "ネオン宇宙の3D立体・スロット＆マルチボール版",
+    url: "https://moracchi.github.io/kenchan-pinball-gemini/",
+    image: "images/kenchan-pinball-gemini.webp",
+    category: "action",
+    description: "立体カメラの3Dネオン版。長押し発射や台ゆらし、マイクラ＆高速ETCランプ、スロット大当たりからの3球マルチボール・3倍FEVER搭載。",
+    hidden: false
+  },
   {
     id: "kenchan-number-island",
     title: "けんちゃんのナンバークラフト",
