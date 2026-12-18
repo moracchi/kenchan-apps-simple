@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>けんちゃんアプリ一覧</title>
-  <meta name="description" content="けんちゃんのゲーム・でんたく・ツールをすぐに開けるシンプルなアプリ一覧ページです。" />
-  <meta name="theme-color" content="#F5F6F8" />
+  <meta name="description" content="けんちゃんのゲーム・でんたく・ツールをすぐに開けるワクワクするアプリ一覧ページです。" />
+  <meta name="theme-color" content="#eef5ff" />
   <!-- iPad Safari ホーム画面追加（Webクリップ）対応 -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -13,14 +13,19 @@
   <meta name="apple-mobile-web-app-title" content="けんちゃんアプリ" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=20261219-3" />
 </head>
 <body ontouchstart="">
+  <!-- 画面上部のカラフルなアクセントライン -->
+  <div class="top-rainbow-bar" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand">
-        <img class="brand-icon" src="favicon.svg" alt="" width="28" height="28" aria-hidden="true" />
-        <h1 id="site-title" class="site-title">けんちゃんアプリ一覧</h1>
+        <img class="brand-icon" src="favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <div class="brand-text">
+          <h1 id="site-title" class="site-title">けんちゃんアプリ一覧</h1>
+        </div>
         <span id="app-count" class="app-count" aria-live="polite"></span>
       </div>
       <nav id="category-nav" class="category-nav" aria-label="カテゴリ絞り込み" role="tablist"></nav>
@@ -28,6 +33,20 @@
   </header>
 
   <main class="container main-content">
+    <!-- さりげなくワクワク感を演出するコンパクトな案内バー -->
+    <section class="hero-strip" aria-label="あそびかた">
+      <p class="hero-copy">
+        <span class="hero-sparkle" aria-hidden="true">✨</span>
+        <span>すきな <strong>がめん</strong> を タップして あそぼう！</span>
+      </p>
+      <div class="hero-devices" aria-hidden="true">
+        <span class="hero-chip">📱 スマホ</span>
+        <span class="hero-chip">💻 ノートPC</span>
+        <span class="hero-chip">🎮 ゲームき</span>
+        <span class="hero-chip">🖥️ モニター</span>
+      </div>
+    </section>
+
     <ul id="app-grid" class="app-grid" aria-label="アプリ一覧"></ul>
     <noscript>
       <p class="noscript-msg">アプリ一覧を表示するには、Safariの設定でJavaScriptを有効にしてください。</p>
@@ -49,7 +68,7 @@
     </div>
   </footer>
 
-  <script src="apps.js?v=20261219-2"></script>
-  <script src="app.js?v=20261219-2"></script>
+  <script src="apps.js?v=20261219-3"></script>
+  <script src="app.js?v=20261219-3"></script>
 </body>
 </html>
