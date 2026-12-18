@@ -10,7 +10,7 @@
  *   subtitle: "バージョンや補足（不要なら ""）",
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
- *   category: "school", // "birthday" | "school" | "action" | "music" | "drive" | "math" | "calc" | "tool"
+ *   category: "school", // "birthday" | "school" | "medal" | "action" | "music" | "drive" | "math" | "calc" | "tool"
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
  * },
@@ -23,13 +23,14 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261219"
+  assetVersion: "20261219-2"
 };
 
 window.APP_CATEGORIES = [
   { id: "all", label: "ぜんぶ" },
   { id: "birthday", label: "たんじょうび" },
   { id: "school", label: "がっこう" },
+  { id: "medal", label: "メダル" },
   { id: "action", label: "アクション" },
   { id: "music", label: "おんがく" },
   { id: "drive", label: "ドライブ" },
@@ -39,6 +40,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "dotchikana-medal-game",
+    title: "どっちかな？",
+    subtitle: "1987 昭和レトロメダルゲーム再現",
+    url: "https://moracchi.github.io/dotchikana-medal-game/",
+    image: "images/dotchikana-medal-game.webp",
+    category: "medal",
+    description: "メダルや10円を入れて「ひだり」「みぎ」を当てる昭和レトロなメダルゲーム。3連勝フィーバーや激アツ予告つき。",
+    hidden: false
+  },
   {
     id: "kenchan-pinball",
     title: "けんちゃんピンボール",
