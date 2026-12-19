@@ -14,6 +14,7 @@
     all: { emoji: "✨", label: "ぜんぶ" },
     birthday: { emoji: "🎂", label: "たんじょうび" },
     school: { emoji: "🏫", label: "がっこう" },
+    sanpo: { emoji: "🪐", label: "おさんぽ" },
     medal: { emoji: "🪙", label: "メダル" },
     action: { emoji: "⚡", label: "アクション" },
     music: { emoji: "🎵", label: "おんがく" },
@@ -31,6 +32,7 @@
 
   // カテゴリごとの標準デバイス傾向（2列・3列・4列でも偏らないように自動調整と併用）
   const CATEGORY_PREFERRED_DEVICE = {
+    sanpo: "laptop",
     medal: "ipad",
     action: "laptop",
     music: "ipad",

@@ -10,7 +10,7 @@
  *   subtitle: "バージョンや補足（不要なら ""）",
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
- *   category: "school", // "birthday" | "school" | "medal" | "action" | "music" | "drive" | "math" | "calc" | "tool"
+ *   category: "school", // "birthday" | "school" | "sanpo" | "medal" | "action" | "music" | "drive" | "math" | "calc" | "tool"
  *   device: "ipad",     // 任意: "ipad" | "laptop"（未指定で自動選択）
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
@@ -24,13 +24,14 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261219-4"
+  assetVersion: "20261219-5"
 };
 
 window.APP_CATEGORIES = [
   { id: "all", label: "ぜんぶ" },
   { id: "birthday", label: "たんじょうび" },
   { id: "school", label: "がっこう" },
+  { id: "sanpo", label: "おさんぽ" },
   { id: "medal", label: "メダル" },
   { id: "action", label: "アクション" },
   { id: "music", label: "おんがく" },
@@ -41,6 +42,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kento-hoshi",
+    title: "けんと星",
+    subtitle: "〜3Dぷらぷら星さんぽ〜 総武線＆防音ガラス高速",
+    url: "https://moracchi.github.io/kento-hoshi/",
+    image: "images/kento-hoshi.webp",
+    category: "sanpo",
+    description: "黄色い総武線や防音ガラス高速道路がまわる丸い星を自由に3Dさんぽ。電車にのったり、ひる・ゆう・よるも切替OK。",
+    hidden: false
+  },
   {
     id: "dotchikana-medal-game",
     title: "どっちかな？",
