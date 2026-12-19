@@ -23,29 +23,24 @@
     tool: { emoji: "🧰", label: "ツール" }
   };
 
-  // デバイス枠の種類ごとのラベル（日本語）
+  // デバイス枠の種類ごとの表示ラベル（iPad・ノートPC の2種類）
   const DEVICE_META = {
-    handheld: { label: "ゲームき" },
-    phone: { label: "スマホ" },
-    laptop: { label: "ノートPC" },
-    desktop: { label: "PCモニター" },
-    tablet: { label: "タブレット" }
+    ipad: { label: "iPad" },
+    laptop: { label: "ノートPC" }
   };
 
-  // カテゴリごとに相性のよいデバイス候補（一覧で見た目が偏らないように順番に割り当て）
-  const CATEGORY_DEVICE_POOL = {
-    medal: ["handheld", "desktop", "phone"],
-    action: ["phone", "desktop", "handheld", "laptop"],
-    music: ["phone", "handheld", "tablet"],
-    birthday: ["tablet", "phone", "laptop"],
-    drive: ["desktop", "laptop", "tablet"],
-    school: ["laptop", "handheld", "tablet", "desktop", "phone"],
-    math: ["tablet", "laptop", "desktop", "handheld", "phone"],
-    calc: ["tablet", "phone", "laptop", "desktop"],
-    tool: ["phone", "tablet", "desktop", "laptop"]
+  // カテゴリごとの標準デバイス傾向（2列・3列・4列でも偏らないように自動調整と併用）
+  const CATEGORY_PREFERRED_DEVICE = {
+    medal: "ipad",
+    action: "laptop",
+    music: "ipad",
+    birthday: "ipad",
+    drive: "laptop",
+    school: "laptop",
+    math: "ipad",
+    calc: "ipad",
+    tool: "laptop"
   };
-
-  const DEFAULT_DEVICE_POOL = ["laptop", "phone", "tablet", "handheld", "desktop"];
 
   // カテゴリIDからラベルを引くための辞書を構築
   const categoryLabelMap = {};
@@ -138,25 +133,36 @@
   }
 
   /**
-   * アプリごとに表示するデバイス枠タイプを決定する
-   * apps.js 側で device が明示指定されていればそれを優先し、
-   * 未指定時はカテゴリ別の候補から隣り合うカードと被りにくいものを選ぶ
+   * アプリごとに表示するデバイス枠（ipad / laptop）を決定する
+   * apps.js で明示指定があれば優先し、未指定時はカテゴリ傾向をベースに
+   * 同じデバイスが3連続以上しないようバランスよく割り当てる
    */
-  function resolveDeviceType(app, index, prevDevice, categoryCounters) {
-    if (app.device && DEVICE_META[app.device]) {
-      return app.device;
+  function resolveDeviceType(app, index, state) {
+    if (app.device === "ipad" || app.device === "tablet") {
+      return "ipad";
     }
-    const pool = CATEGORY_DEVICE_POOL[app.category] || DEFAULT_DEVICE_POOL;
-    const count = categoryCounters[app.category] || 0;
-    categoryCounters[app.category] = count + 1;
+    if (app.device === "laptop" || app.device === "pc") {
+      return "laptop";
+    }
 
-    let chosen = pool[count % pool.length];
-    if (chosen === prevDevice && pool.length > 1) {
-      chosen = pool[(count + 1) % pool.length];
+    // カテゴリごとの交互傾向をベースに、同じデバイスが3連続にならないよう調整
+    const catCount = state.categoryCounts[app.category] || 0;
+    state.categoryCounts[app.category] = catCount + 1;
+
+    const base = CATEGORY_PREFERRED_DEVICE[app.category] || (index % 2 === 0 ? "ipad" : "laptop");
+    let chosen = catCount % 2 === 0 ? base : base === "ipad" ? "laptop" : "ipad";
+
+    if (state.lastDevice === chosen && state.streak >= 2) {
+      chosen = chosen === "ipad" ? "laptop" : "ipad";
     }
-    if (chosen === prevDevice) {
-      chosen = DEFAULT_DEVICE_POOL[(index + 1) % DEFAULT_DEVICE_POOL.length];
+
+    if (state.lastDevice === chosen) {
+      state.streak += 1;
+    } else {
+      state.lastDevice = chosen;
+      state.streak = 1;
     }
+
     return chosen;
   }
 
@@ -183,7 +189,9 @@
       img.addEventListener("error", function () {
         screen.textContent = "";
         screen.appendChild(createFallbackThumb(app.title));
-        screen.appendChild(createEl("span", "device-glare"));
+        const glare = createEl("span", "device-glare");
+        glare.setAttribute("aria-hidden", "true");
+        screen.appendChild(glare);
       });
       screen.appendChild(img);
     } else {
@@ -198,14 +206,14 @@
   }
 
   /**
-   * デバイス種別ごとの立体ガジェット枠（ノートPC・スマホ・タブレット・ゲーム機・PCモニター）を生成する
+   * デバイス種別ごとの立体ガジェット枠（iPad・ノートPC）を生成する
    */
   function createDeviceFrame(deviceType, app, index) {
     const frame = createEl("div", "device-frame device-" + deviceType);
     const screen = createScreenContent(app, index);
 
     if (deviceType === "laptop") {
-      // ノートPC：上部ベゼル（Webカメラ＋LED）＋液晶＋アルミキーボード台座
+      // ノートPC：Webカメラ＆LED付きベゼル＋液晶＋アルミキーボード台座＋底面ゴム足
       const lid = createEl("div", "laptop-lid");
       const camBar = createEl("div", "laptop-camera");
       camBar.setAttribute("aria-hidden", "true");
@@ -218,94 +226,28 @@
       base.setAttribute("aria-hidden", "true");
       base.appendChild(createEl("span", "laptop-notch"));
 
+      const feet = createEl("div", "laptop-feet");
+      feet.setAttribute("aria-hidden", "true");
+      feet.appendChild(createEl("span", "laptop-foot"));
+      feet.appendChild(createEl("span", "laptop-foot"));
+
       frame.appendChild(lid);
       frame.appendChild(base);
-    } else if (deviceType === "phone") {
-      // 横持ちスマホ：丸みのある本体＋ノッチピル＋画面下ホームバー
-      const body = createEl("div", "phone-body");
-      const island = createEl("span", "phone-island");
-      island.setAttribute("aria-hidden", "true");
-      const homeBar = createEl("span", "phone-home-bar");
+      frame.appendChild(feet);
+    } else {
+      // iPad（横持ち）：アルミ外枠＋上辺中央フロントカメラ＋画面下ホームインジケーターバー
+      const body = createEl("div", "ipad-body");
+      const camBar = createEl("div", "ipad-camera");
+      camBar.setAttribute("aria-hidden", "true");
+      camBar.appendChild(createEl("span", "ipad-sensor"));
+      camBar.appendChild(createEl("span", "ipad-lens"));
+
+      const homeBar = createEl("span", "ipad-home-bar");
       homeBar.setAttribute("aria-hidden", "true");
       screen.appendChild(homeBar);
 
-      body.appendChild(island);
+      body.appendChild(camBar);
       body.appendChild(screen);
-      frame.appendChild(body);
-    } else if (deviceType === "desktop") {
-      // デスクトップPCモニター：ミニブラウザバー付き画面＋スタンド
-      const monitor = createEl("div", "desktop-monitor");
-      const bar = createEl("div", "browser-bar");
-      bar.setAttribute("aria-hidden", "true");
-
-      const dots = createEl("span", "browser-dots");
-      dots.appendChild(createEl("i", "dot-r"));
-      dots.appendChild(createEl("i", "dot-y"));
-      dots.appendChild(createEl("i", "dot-g"));
-
-      const urlPill = createEl("span", "browser-url");
-      bar.appendChild(dots);
-      bar.appendChild(urlPill);
-
-      const viewport = createEl("div", "desktop-viewport");
-      viewport.appendChild(bar);
-      viewport.appendChild(screen);
-
-      const chin = createEl("div", "desktop-chin");
-      chin.setAttribute("aria-hidden", "true");
-      chin.appendChild(createEl("span", "desktop-power-led"));
-
-      monitor.appendChild(viewport);
-      monitor.appendChild(chin);
-
-      const stand = createEl("div", "desktop-stand");
-      stand.setAttribute("aria-hidden", "true");
-      stand.appendChild(createEl("span", "desktop-neck"));
-      stand.appendChild(createEl("span", "desktop-foot"));
-
-      frame.appendChild(monitor);
-      frame.appendChild(stand);
-    } else if (deviceType === "handheld") {
-      // 携帯ゲーム機：左右のカラフルコントローラー＋中央スクリーン
-      const leftPad = createEl("div", "joycon joycon-left");
-      leftPad.setAttribute("aria-hidden", "true");
-      leftPad.appendChild(createEl("span", "jc-stick"));
-      const dpad = createEl("span", "jc-dpad");
-      dpad.appendChild(createEl("i"));
-      dpad.appendChild(createEl("i"));
-      dpad.appendChild(createEl("i"));
-      dpad.appendChild(createEl("i"));
-      leftPad.appendChild(dpad);
-
-      const center = createEl("div", "handheld-center");
-      center.appendChild(screen);
-
-      const rightPad = createEl("div", "joycon joycon-right");
-      rightPad.setAttribute("aria-hidden", "true");
-      const buttons = createEl("span", "jc-abxy");
-      buttons.appendChild(createEl("i", "btn-a"));
-      buttons.appendChild(createEl("i", "btn-b"));
-      buttons.appendChild(createEl("i", "btn-x"));
-      buttons.appendChild(createEl("i", "btn-y"));
-      rightPad.appendChild(buttons);
-      rightPad.appendChild(createEl("span", "jc-stick"));
-
-      frame.appendChild(leftPad);
-      frame.appendChild(center);
-      frame.appendChild(rightPad);
-    } else {
-      // タブレット（iPad風）：スリムベゼル＋カメラ＋ホームボタン風アクセント
-      const body = createEl("div", "tablet-body");
-      const cam = createEl("span", "tablet-camera");
-      cam.setAttribute("aria-hidden", "true");
-      const screenWrap = createEl("div", "tablet-screen-wrap");
-      screenWrap.appendChild(screen);
-      const home = createEl("span", "tablet-home");
-      home.setAttribute("aria-hidden", "true");
-
-      body.appendChild(cam);
-      body.appendChild(screenWrap);
-      body.appendChild(home);
       frame.appendChild(body);
     }
 
@@ -319,7 +261,7 @@
     const catId = app.category || "tool";
     const catMeta = CATEGORY_META[catId] || { emoji: "🎮", label: catId };
     const catLabel = categoryLabelMap[catId] || catMeta.label;
-    const devMeta = DEVICE_META[deviceType] || DEVICE_META.tablet;
+    const devMeta = DEVICE_META[deviceType] || DEVICE_META.ipad;
 
     const li = createEl("li", "app-item");
     li.dataset.category = catId;
@@ -444,12 +386,14 @@
   function buildGrid() {
     if (!gridEl) return;
     const fragment = document.createDocumentFragment();
-    const categoryCounters = {};
-    let prevDevice = "";
+    const state = {
+      categoryCounts: {},
+      lastDevice: "",
+      streak: 0
+    };
 
     cardItems = allApps.map(function (app, index) {
-      const deviceType = resolveDeviceType(app, index, prevDevice, categoryCounters);
-      prevDevice = deviceType;
+      const deviceType = resolveDeviceType(app, index, state);
       const item = createCard(app, index, deviceType);
       fragment.appendChild(item);
       return item;

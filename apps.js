@@ -11,7 +11,7 @@
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
  *   category: "school", // "birthday" | "school" | "medal" | "action" | "music" | "drive" | "math" | "calc" | "tool"
- *   device: "laptop",   // 任意: "laptop" | "phone" | "tablet" | "handheld" | "desktop"（未指定で自動選択）
+ *   device: "ipad",     // 任意: "ipad" | "laptop"（未指定で自動選択）
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
  * },
@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261219-3"
+  assetVersion: "20261219-4"
 };
 
 window.APP_CATEGORIES = [
