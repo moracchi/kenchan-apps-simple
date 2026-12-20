@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261219-5"
+  assetVersion: "20261220"
 };
 
 window.APP_CATEGORIES = [
@@ -42,6 +42,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "janken-chan-deluxe",
+    title: "じゃんけんちゃん",
+    subtitle: "レトロ筐体・メダル＆数字ルーレット",
+    url: "https://moracchi.github.io/janken-chan-deluxe/",
+    image: "images/janken-chan-deluxe.webp",
+    category: "medal",
+    description: "メダルを賭けてグー・チョキ・パーで勝負するレトロ筐体ゲーム。数字ルーレット・777スロット・連勝フィーバーや確率実験つき。",
+    hidden: false
+  },
   {
     id: "kento-hoshi",
     title: "けんと星",
