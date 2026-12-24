@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261220"
+  assetVersion: "20261224"
 };
 
 window.APP_CATEGORIES = [
@@ -42,6 +42,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "block-music",
+    title: "けんちゃんのブロックミュージック",
+    subtitle: "あるくと なる 3Dクリスマスソング",
+    url: "https://moracchi.github.io/ken-calculator/music/",
+    image: "images/block-music.webp",
+    category: "music",
+    description: "雪の道にならんだドレミのブロックを、歩いたり走ったりすると曲になる3Dゲーム。クリスマスソング5曲と、ピアノでつくるモードつき。",
+    hidden: false
+  },
   {
     id: "janken-chan-deluxe",
     title: "じゃんけんちゃん",
