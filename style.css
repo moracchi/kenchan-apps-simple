@@ -112,6 +112,17 @@
   --cat-shadow: rgba(147, 51, 234, 0.34);
 }
 
+[data-category="train"] {
+  --cat-accent: #2563eb;
+  --cat-accent-2: #0ea5e9;
+  --cat-soft: #eff6ff;
+  --cat-ink: #1d4ed8;
+  --cat-stage-1: #dbeafe;
+  --cat-stage-2: #e0f2fe;
+  --cat-dot: rgba(37, 99, 235, 0.15);
+  --cat-shadow: rgba(37, 99, 235, 0.34);
+}
+
 [data-category="drive"] {
   --cat-accent: #059669;
   --cat-accent-2: #10b981;

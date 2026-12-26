@@ -10,7 +10,7 @@
  *   subtitle: "バージョンや補足（不要なら ""）",
  *   url: "https://moracchi.github.io/your-app/",
  *   image: "images/your-app.webp",
- *   category: "school", // "birthday" | "school" | "sanpo" | "medal" | "action" | "music" | "drive" | "math" | "calc" | "tool"
+ *   category: "school", // "birthday" | "school" | "sanpo" | "medal" | "action" | "music" | "train" | "drive" | "math" | "calc" | "tool"
  *   device: "ipad",     // 任意: "ipad" | "laptop"（未指定で自動選択）
  *   description: "簡単な説明（1〜2行）",
  *   hidden: false
@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261224"
+  assetVersion: "20261226"
 };
 
 window.APP_CATEGORIES = [
@@ -35,6 +35,7 @@ window.APP_CATEGORIES = [
   { id: "medal", label: "メダル" },
   { id: "action", label: "アクション" },
   { id: "music", label: "おんがく" },
+  { id: "train", label: "でんしゃ" },
   { id: "drive", label: "ドライブ" },
   { id: "math", label: "そすう・かず" },
   { id: "calc", label: "でんたく" },
@@ -42,6 +43,26 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-densha-de-go",
+    title: "けんちゃん電車でGO",
+    subtitle: "プラレール風 3D線路づくり＆本格マスコン",
+    url: "https://moracchi.github.io/kenchan-densha-de-go/",
+    image: "images/kenchan-densha-de-go.webp",
+    category: "train",
+    description: "青いプラレール風線路を3階建て・分岐つきで組んで運転。新幹線やSLなど4車両、8段マスコン・4視点・車内アナウンスつき。",
+    hidden: false
+  },
+  {
+    id: "kenchan-train",
+    title: "けんちゃん電車でいこう",
+    subtitle: "うみの島ジオラマ・3ボタンかんたん運転",
+    url: "https://moracchi.github.io/kenchan-train/",
+    image: "images/kenchan-train.webp",
+    category: "train",
+    description: "灯台やヨットがある3つの島に線路を引いて走らせる3D鉄道ゲーム。4色の3両電車を加速・定速・ブレーキの3ボタンで楽しく運転。",
+    hidden: false
+  },
   {
     id: "block-music",
     title: "けんちゃんのブロックミュージック",
