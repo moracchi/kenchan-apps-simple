@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261226"
+  assetVersion: "20261227"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,16 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-line-go",
+    title: "けんちゃん線でGO",
+    subtitle: "3路線・ぴったり停車スコアアタック",
+    url: "https://moracchi.github.io/kenchan-line-go/",
+    image: "images/kenchan-line-go.webp",
+    category: "train",
+    description: "海・紅葉・夕焼け都市の3路線を走り、制動距離ゲージで駅にぴったり停車する運転ゲーム。速度ゲート・踏切警笛・ランキングつき。",
+    hidden: false
+  },
   {
     id: "kenchan-densha-de-go",
     title: "けんちゃん電車でGO",
