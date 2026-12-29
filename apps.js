@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261229-3"
+  assetVersion: "20261230-1"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "omikuji",
+    title: "まいにち おみくじ",
+    subtitle: "なまえを入れて1日1回！ 全100しゅるい",
+    url: "https://moracchi.github.io/omikuji/",
+    image: "images/omikuji.webp",
+    category: "tool",
+    device: "ipad",
+    description: "なまえごとに1日1回ひける和モダンなおみくじ。シャカシャカ和楽器サウンド＆豪華な演出、ラッキーアイテムのひとこと、過去りれき＆100しゅるい図鑑つき。",
+    hidden: false
+  },
   {
     id: "wani-splash",
     title: "ワニスプラッシュ！",
