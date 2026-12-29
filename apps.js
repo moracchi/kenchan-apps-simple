@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261229-2"
+  assetVersion: "20261229-3"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "wani-splash",
+    title: "ワニスプラッシュ！",
+    subtitle: "45秒のワニたたき！ さいごの10秒は得点2倍",
+    url: "https://moracchi.github.io/wani-splash/",
+    image: "images/wani-splash.webp",
+    category: "action",
+    device: "ipad",
+    description: "うきわから飛び出すワニをタップ！ 金のワニは50点。ヘルメットのワニは2回たたこう。コンボをつなげて1位をめざそう！",
+    hidden: false
+  },
   {
     id: "kenchan-mato-3d",
     title: "けんちゃんの的当て3D",
