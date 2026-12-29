@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261230-1"
+  assetVersion: "20261230-2"
 };
 
 window.APP_CATEGORIES = [
@@ -69,7 +69,7 @@ window.KENCHAN_APPS = [
     id: "kenchan-mato-3d",
     title: "けんちゃんの的当て3D",
     subtitle: "1〜3人でダーツ対決！ 1人10投",
-    url: "https://kenchan-mato-3d.sinsypher.chatgpt.site/",
+    url: "https://moracchi.github.io/kenchan-apps-simple/kenchan-mato-3d/",
     image: "images/kenchan-mato-3d.webp",
     category: "action",
     device: "ipad",

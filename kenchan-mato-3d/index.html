@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#071037">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="的当て3D">
+<link rel="apple-touch-icon" href="touch.png?v=3">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>けんちゃんの的当て3D</title>
+<link rel="preload" href="arena.webp" as="image">
+<link rel="preload" href="title.webp" as="image">
+<link rel="icon" href="dart.svg">
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="core.js?v=3"></script>
+<script defer src="records.js?v=3"></script>
+<script defer src="sound.js?v=3"></script>
+<script defer src="draw.js?v=3"></script>
+<script defer src="app.js?v=3"></script>
+</head>
+<body>
+<main id="game">
+<div id="sky"></div>
+<div id="home">
+<div id="sparkles" aria-hidden="true"></div>
+<div class="topline">
+<button class="best" data-action="rank" aria-label="ベストスコアとランキング"><i data-icon="crown"></i><span>ベスト</span><b id="best">0</b><span>点</span></button>
+<button class="snd circle" data-action="audio" aria-label="音の設定"><i data-icon="volume"></i></button>
+</div>
+<div class="centerpiece">
+<h1><img draggable="false" width="1774" height="887" src="title.webp" alt="けんちゃんの的当て3D"></h1>
+<p class="catch"><span><strong>10</strong>投で勝負！ ねらえ、トリプル！</span></p>
+<div class="modes"><button class="big yellow" data-action="solo"><i data-icon="person"></i>ひとりで</button>
+<button class="big blue" data-action="multi"><i data-icon="group"></i>みんなで</button></div>
+<nav>
+<button class="small" data-action="rank"><i data-icon="trophy"></i>ランキング</button>
+<button class="small" data-action="balls"><i data-icon="dart"></i>ダーツ</button>
+<button class="small" data-action="help"><i data-icon="book"></i>あそびかた</button>
+</nav>
+</div>
+</div>
+<div id="field" hidden>
+<canvas id="board" aria-hidden="true"></canvas>
+<canvas id="arena" aria-label="下から上にフリック。角度で左右、はなすタイミングで高さが決まります"></canvas>
+<div class="hud">
+<div class="leftHud">
+<div class="progress"><div id="tag"></div><div><b id="shot">1</b> / 10 投</div><div id="dots"></div></div>
+<div id="standings"></div>
+</div>
+<div class="rightHud">
+<div class="pauseRt"><button class="circle snd" data-action="audio" aria-label="音の設定"><i data-icon="volume"></i></button>
+<button class="circle" data-action="pause" aria-label="一時停止"><i data-icon="pause"></i></button></div>
+<div id="rate"></div></div></div>
+<div id="turnName" aria-live="polite"></div><div id="quick"></div>
+<div id="hint"></div><div id="impact" hidden aria-live="polite"></div></div>
+<section id="shade" hidden><div id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"></div></section>
+<div id="toast" role="status" hidden></div>
+</main>
+</body></html>
