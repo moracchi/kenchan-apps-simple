@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261229-1"
+  assetVersion: "20261229-2"
 };
 
 window.APP_CATEGORIES = [
@@ -46,12 +46,12 @@ window.KENCHAN_APPS = [
   {
     id: "kenchan-mato-3d",
     title: "けんちゃんの的当て3D",
-    subtitle: "1〜3人で遊べる10球勝負",
+    subtitle: "1〜3人でダーツ対決！ 1人10投",
     url: "https://kenchan-mato-3d.sinsypher.chatgpt.site/",
     image: "images/kenchan-mato-3d.webp",
     category: "action",
     device: "ipad",
-    description: "指でボールをすべらせて、動く的のど真ん中をねらおう！5球目と10球目は得点2倍。日替わりコースとランキングつき。",
+    description: "固定の的に向かってフリック！ 角度とタイミングでトリプルをねらおう。1投ずつ交代、最後は全員5倍で大逆転のチャンス！",
     hidden: false
   },
   {
