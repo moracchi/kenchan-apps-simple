@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261230-3"
+  assetVersion: "20261230-4"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "mahojin",
+    title: "けんちゃんの まほうじん",
+    subtitle: "3×3・4×4・5×5 どこを たしても おなじ数！",
+    url: "https://moracchi.github.io/ken-calculator/mahojin/",
+    image: "images/mahojin.webp",
+    category: "math",
+    device: "ipad",
+    description: "0〜99のすきな数や、れんぞくの数で魔方陣をつくろう。合計やこうほの数を教えてくれるフクロウ、穴あきもんだい、ずかん＆しょうごうつき。",
+    hidden: false
+  },
   {
     id: "takoyaki",
     title: "けんちゃんの たこやきやさん",
