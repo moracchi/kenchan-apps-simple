@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261230-2"
+  assetVersion: "20261230-3"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "takoyaki",
+    title: "けんちゃんの たこやきやさん",
+    subtitle: "2ふんで いくら うれるかな？ ランキングつき",
+    url: "https://moracchi.github.io/ken-calculator/takoyaki/",
+    image: "images/takoyaki.webp",
+    category: "action",
+    device: "ipad",
+    description: "きじを流して、たこを入れて、指でくるっと返す屋台ゲーム。ふねに入れてソースやマヨネーズをかけよう。ジューッと焼ける音とおまつりばやしつき。",
+    hidden: false
+  },
   {
     id: "omikuji",
     title: "まいにち おみくじ",
