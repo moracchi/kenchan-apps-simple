@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261230-4"
+  assetVersion: "20261230-5"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-mahojin-tower",
+    title: "けんちゃんの まほうじんタワー",
+    subtitle: "3Dブロックの とうで つくる まほうじん",
+    url: "https://moracchi.github.io/kenchan-mahojin-tower/",
+    image: "images/kenchan-mahojin-tower.webp",
+    category: "math",
+    device: "ipad",
+    description: "10のかたまりと 1のブロックを つんで まほうじんをつくろう。水位ゲージと 虹のかけはし、4たくヒント、たかさチャレンジつき。",
+    hidden: false
+  },
   {
     id: "mahojin",
     title: "けんちゃんの まほうじん",
