@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261231-3"
+  assetVersion: "20261231-4"
 };
 
 window.APP_CATEGORIES = [
@@ -46,7 +46,7 @@ window.KENCHAN_APPS = [
   {
     id: "shokudo",
     title: "けんちゃんの しょくどう",
-    subtitle: "ずんだもんと いっしょに 7品の りょうりを つくろう",
+    subtitle: "ずんだもんと いっしょに 12品の りょうりを つくろう",
     url: "https://moracchi.github.io/ken-calculator/shokudo/",
     image: "images/shokudo.webp",
     category: "action",
