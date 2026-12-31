@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261231-4"
+  assetVersion: "20261231-5"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "mind-magic",
+    title: "白猫ルナの数字マジック",
+    subtitle: "きみの心の中の数を、ずんだもんの声で当てるよ",
+    url: "https://moracchi.github.io/ken-calculator/mind-magic/",
+    image: "images/mind-magic.webp",
+    category: "math",
+    device: "ipad",
+    description: "1から100までの数を、ひとつだけ思いうかべてね。本やカギ、星座をえらぶと、白猫ルナの水晶玉にふしぎなことが起こるよ！",
+    hidden: false
+  },
   {
     id: "shokudo",
     title: "けんちゃんの しょくどう",
