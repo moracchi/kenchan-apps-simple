@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261230-5"
+  assetVersion: "20261231-1"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "kenchan-kitchen",
+    title: "けんちゃんのキッチン",
+    subtitle: "切って、まぜて、くるっと返そう！ 5品の料理にチャレンジ",
+    url: "https://moracchi.github.io/ken-calculator/kitchen/",
+    image: "images/kenchan-kitchen.webp",
+    category: "action",
+    device: "ipad",
+    description: "ざるそば、たこ焼き、カレーライス、オムライス、パンケーキを作ろう。料理の音と声のガイドつき。じっくり遊んだら、タイムアタックで自己ベストをめざそう！",
+    hidden: false
+  },
   {
     id: "kenchan-mahojin-tower",
     title: "けんちゃんの まほうじんタワー",
