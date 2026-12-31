@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261231-1"
+  assetVersion: "20261231-2"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "mogumogu-kitchen",
+    title: "もぐもぐキッチン！",
+    subtitle: "音と手ざわりで楽しむ わくわく料理ゲーム",
+    url: "https://moracchi.github.io/mogumogu-kitchen/",
+    image: "images/mogumogu-kitchen.webp",
+    category: "action",
+    device: "ipad",
+    description: "ざるそば・たこやき・カレーライスを、切る・まぜる・くるくる焼くなどのタッチ操作とリアルな調理音＆キャラボイスで楽しく作ろう！動物のお客さん・ごほうびショップ・図鑑つき。",
+    hidden: false
+  },
   {
     id: "kenchan-kitchen",
     title: "けんちゃんのキッチン",
