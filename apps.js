@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261231-6"
+  assetVersion: "20261231-7"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "zundamon-magic",
+    title: "ずんだもんの 読心マジックショー",
+    subtitle: "マジシャン ずんだもんが、7枚の 魔法カードで 心を 見ぬくよ",
+    url: "https://moracchi.github.io/zundamon-magic/",
+    image: "images/zundamon-magic.webp",
+    category: "math",
+    device: "ipad",
+    description: "1から100までの 数字を ひとつ 思いうかべてね。ずんだもんの 7スタイルの 声と 7枚の ふしぎな カード、ドキドキの ぎゃくてん演出で ピタリと 当てちゃうよ！",
+    hidden: false
+  },
   {
     id: "yogen",
     title: "よげんの ふうとう",
