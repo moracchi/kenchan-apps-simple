@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261231-7"
+  assetVersion: "20261231-8"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "house2078",
+    title: "けんちゃんハウス2078",
+    subtitle: "けんちゃんが かいた 絵の 中に はいれるよ",
+    url: "https://moracchi.github.io/ken-calculator/house2078/",
+    image: "images/house2078.webp",
+    category: "sanpo",
+    device: "ipad",
+    description: "けんちゃんが かいた 家の絵が、歩ける 3Dの おうちに なったよ。レバー、電卓、TNT、ひきだし、トイレ、スカイツリーの 夜景。さわると ぜんぶ うごく！ かくれた ひみつを さがそう。",
+    hidden: false
+  },
   {
     id: "zundamon-magic",
     title: "ずんだもんの 読心マジックショー",
