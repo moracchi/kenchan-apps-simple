@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
   // 元のゲーム版ページへのリンク（不要なら空文字 ""）
   originalUrl: "https://moracchi.github.io/kenchan-apps/",
   // 画像差し替え時に iPad Safari のキャッシュを更新するためのバージョン
-  assetVersion: "20261231-5"
+  assetVersion: "20261231-6"
 };
 
 window.APP_CATEGORIES = [
@@ -43,6 +43,17 @@ window.APP_CATEGORIES = [
 ];
 
 window.KENCHAN_APPS = [
+  {
+    id: "yogen",
+    title: "よげんの ふうとう",
+    subtitle: "とうめいな 手品師が、心の中の 数字を 当てるよ",
+    url: "https://moracchi.github.io/ken-calculator/yogen/",
+    image: "images/yogen.webp",
+    category: "math",
+    device: "ipad",
+    description: "1から100までの 数字を、ひとつ 思いうかべてね。ずんだもんの 声の しつもんに 答えていくと……さいしょから つるしてあった ふうとうの 中に、その 数字が！ かぞくの 前で やってみよう。",
+    hidden: false
+  },
   {
     id: "mind-magic",
     title: "白猫ルナの数字マジック",
